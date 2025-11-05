@@ -1,0 +1,8 @@
+C:\Users\adminsena\Documents\CajeroLitePOO\obj\Debug\CajeroLitePOO.csproj.AssemblyReference.cache
+C:\Users\adminsena\Documents\CajeroLitePOO\obj\Debug\CajeroLitePOO.csproj.CoreCompileInputs.cache
+C:\Users\adminsena\Documents\CajeroLitePOO\bin\Debug\CajeroLitePOO.exe.config
+C:\Users\adminsena\Documents\CajeroLitePOO\bin\Debug\CajeroLitePOO.exe
+C:\Users\adminsena\Documents\CajeroLitePOO\bin\Debug\CajeroLitePOO.pdb
+C:\Users\adminsena\Documents\CajeroLitePOO\obj\Debug\CajeroLitePOO.exe
+C:\Users\adminsena\Documents\CajeroLitePOO\obj\Debug\CajeroLitePOO.pdb
+C:\Users\adminsena\Documents\CajeroLitePOO\obj\Debug\CajeroLitePOO.exe.config

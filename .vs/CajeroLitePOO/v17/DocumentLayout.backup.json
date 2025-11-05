@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|c:\\users\\adminsena\\documents\\cajerolitepoo\\entidades\\utilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|solutionrelative:entidades\\utilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|c:\\users\\adminsena\\documents\\cajerolitepoo\\entidades\\cuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|solutionrelative:entidades\\cuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|CajeroLitePOO||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|c:\\users\\adminsena\\documents\\cajerolitepoo\\app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|solutionrelative:app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|c:\\users\\adminsena\\documents\\cajerolitepoo\\entidades\\cajero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|solutionrelative:entidades\\cajero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|c:\\users\\adminsena\\documents\\cajerolitepoo\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|solutionrelative:entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FC309B9-8421-46D5-AA41-73E2D01C76F8}|CajeroLitePOO.csproj|c:\\users\\adminsena\\documents\\cajerolitepoo\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 219,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\Entidades\\Usuario.cs",
+              "RelativeDocumentMoniker": "Entidades\\Usuario.cs",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\Entidades\\Usuario.cs",
+              "RelativeToolTip": "Entidades\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:45:49.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cajero.cs",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\Entidades\\Cajero.cs",
+              "RelativeDocumentMoniker": "Entidades\\Cajero.cs",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\Entidades\\Cajero.cs",
+              "RelativeToolTip": "Entidades\\Cajero.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAkwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:45:24.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Utilidades.cs",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\Entidades\\Utilidades.cs",
+              "RelativeDocumentMoniker": "Entidades\\Utilidades.cs",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\Entidades\\Utilidades.cs",
+              "RelativeToolTip": "Entidades\\Utilidades.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwCoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:41:38.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cuenta.cs",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\Entidades\\Cuenta.cs",
+              "RelativeDocumentMoniker": "Entidades\\Cuenta.cs",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\Entidades\\Cuenta.cs",
+              "RelativeToolTip": "Entidades\\Cuenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:29:50.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CajeroLitePOO",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\CajeroLitePOO.csproj",
+              "RelativeDocumentMoniker": "CajeroLitePOO.csproj",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\CajeroLitePOO.csproj",
+              "RelativeToolTip": "CajeroLitePOO.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T00:22:51.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\App\\Program.cs",
+              "RelativeDocumentMoniker": "App\\Program.cs",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\CajeroLitePOO\\App\\Program.cs",
+              "RelativeToolTip": "App\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T00:22:30.163Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
